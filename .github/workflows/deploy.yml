@@ -32,4 +32,4 @@ jobs:
         with:
           # Angular 17+ outputs to 'browser' folder by default
           folder: dist/event-management-system/browser
-          branch: gh-pages
+          branch: gh-pagesng 
